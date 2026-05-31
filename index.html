@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unearth Hostel | ECO-SANCTUARY & CREATIVE RETREAT</title>
+  <!-- Exquisite typography selection: Cormorant Garamond (editorail serif), Inter (refined sans), and Space Grotesk (tech/architectural mono accents) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <!-- Premium Cursor Aura (Follows cursor, adds luxury interactive flare) -->
+  <div id="cursor-aura"></div>
+  <div id="cursor-dot"></div>
+
+  <!-- Ambient Layout Lines & Coordinate Grid -->
+  <div class="luxury-grid-overlay">
+    <div class="grid-line line-1"></div>
+    <div class="grid-line line-2"></div>
+    <div class="grid-line line-3"></div>
+    <div class="grid-line line-4"></div>
+  </div>
+
+  <!-- Luxury Top Navigation Bar -->
+  <header id="main-header">
+    <div class="header-container">
+      <div id="brand-logo" class="logo-area">
+        <a href="#" class="brand-link">
+          <span class="logo-un">UN</span>
+          <span class="logo-earth">EARTH</span>
+        </a>
+        <div class="logo-tagline">AUROVILLE</div>
+      </div>
+      
+      <!-- Right Controls & Navigation Trigger -->
+      <nav id="desktop-nav" class="nav-links">
+        <a href="#about" class="nav-item">THE NARRATIVE</a>
+        <a href="#experience" class="nav-item">EXPERIENCES</a>
+        <a href="#accommodation" class="nav-item">SANCTUARY SUITES</a>
+        <a href="#gallery" class="nav-item">GALLERY</a>
+        <a href="#location" class="nav-item">JOURNEY</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#reserve" id="nav-booking-cta" class="primary-btn-outline">RESERVE STAY</a>
+        <button id="menu-toggle-btn" class="menu-burger" aria-label="Toggle Navigation Menu">
+          <span class="burger-line line-top"></span>
+          <span class="burger-line line-mid"></span>
+          <span class="burger-line line-bot"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Fullscreen Luxury Overlay Navigation Menu -->
+  <div id="fullscreen-overlay-menu" class="overlay-menu">
+    <div class="overlay-menu-content">
+      <div class="overlay-meta">
+        <span class="meta-coords">11.986° N / 79.809° E</span>
+        <span class="meta-divider"></span>
+        <span class="meta-project">unearth.hostel</span>
+      </div>
+      <ul class="overlay-nav-list">
+        <li><a href="#about" class="overlay-link" data-num="01">NARRATIVE</a></li>
+        <li><a href="#highlights" class="overlay-link" data-num="02">THE HEARTH</a></li>
+        <li><a href="#experience" class="overlay-link" data-num="03">CURATED RITUALS</a></li>
+        <li><a href="#accommodation" class="overlay-link" data-num="04">SLEEP CHAMBERS</a></li>
+        <li><a href="#gallery" class="overlay-link" data-num="05">SHADOW & LIGHT</a></li>
+        <li><a href="#testimonials" class="overlay-link" data-num="06">TESTIMONIES</a></li>
+        <li><a href="#reserve" class="overlay-link" data-num="07">COMMENCE RESERVATION</a></li>
+      </ul>
+      <div class="overlay-footer">
+        <div class="overlay-foot-col">
+          <h4>LOCALE</h4>
+          <p>Near Dinesh Restaurant, Auroville Road,<br>near solar kitchen, 605101 Auroville, India</p>
+        </div>
+        <div class="overlay-foot-col">
+          <h4>INQUIRIES</h4>
+          <p>hospitality@unearthhostel.com<br>+91 98453 00810</p>
+        </div>
+        <div class="overlay-foot-col">
+          <h4>SOCIALS</h4>
+          <div class="overlay-socials">
+            <a href="#">INSTAGRAM</a>
+            <a href="#">PINTEREST</a>
+            <a href="#">JOURNAL</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Scrollable Canvas Content -->
+  <main id="smooth-scroll-wrapper">
+
+    <!-- HERO SECTION: Interactive vector motion graphic space -->
+    <section id="hero" class="hero-wrapper sec-dark">
+      <!-- HTML5 Canvas for rich interactive mathematical waves ("unearthing custom graphics") -->
+      <canvas id="hero-motion-canvas" class="hero-canvas"></canvas>
+      
+      <!-- Visual lighting nodes reacting to mouse -->
+      <div class="ambient-glow glow-gold"></div>
+      <div class="ambient-glow glow-emerald"></div>
+
+      <div class="hero-content">
+        <!-- Technical Label / coordinates -->
+        <div class="hero-metadata" data-scroll-reveal="fade-up" data-delay="100">
+          <div class="meta-pill">ECO-SANCTUARY</div>
+          <span class="lat-long">11.9862° N &nbsp; 79.8092° E</span>
+          <span class="divider-dot"></span>
+          <span class="rating-badge">9.2 RATED DESTITUDE</span>
+        </div>
+
+        <!-- Cinematic Animated Typography -->
+        <h1 class="hero-main-title" data-scroll-reveal="fade-up" data-delay="300">
+          <span class="title-top">UNEARTH</span>
+          <span class="title-bottom">HOSTEL</span>
+        </h1>
+
+        <!-- The Tagline Expanded Contextually -->
+        <div class="tagline-container" data-scroll-reveal="fade-up" data-delay="500">
+          <span class="tagline-primary">create own</span>
+          <span class="tagline-secondary">Narrative. Space. Ritual.</span>
+        </div>
+
+        <p class="hero-description" data-scroll-reveal="fade-up" data-delay="700">
+          A bespoke eco-sanctuary hidden in the mystical periphery of Auroville. Designed for creatives, travellers, and soul-seekers to carve their own presence, cocooned in premium architectural comfort and lush bio-gardens.
+        </p>
+
+        <div class="hero-actions" data-scroll-reveal="fade-up" data-delay="900">
+          <a href="#reserve" class="primary-btn-gold">
+            <span>SECURE ACCOMMODATION</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="btn-arrow-icon">
+              <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#about" class="secondary-btn-scroll">
+            <span class="scroll-btn-dot"></span>
+            <span>EXPLORE STORY</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick highlight numbers panel at bottom of hero -->
+      <div class="hero-stats-panel" data-scroll-reveal="fade-up" data-delay="1100">
+        <div class="stat-box">
+          <span class="stat-num">9.0</span>
+          <span class="stat-lbl">GUEST EXCELLENCE SCORE</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-box">
+          <span class="stat-num">9.2</span>
+          <span class="stat-lbl">COUPLES FAVORITE LOCATION</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-box">
+          <span class="stat-num">11<span class="units">KM</span></span>
+          <span class="stat-lbl">FROM SRIMIN TEMPLE & TEMPLE</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: ABOUT / PHILOSOPHY NARRATIVE -->
+    <section id="about" class="about-narrative sec-light">
+      <div class="section-container">
+        <!-- Subheader layout -->
+        <div class="section-header-luxury align-left">
+          <div class="sc-letterhead">THE CONCEPTUAL FOUNDATION</div>
+          <h2 class="sc-main-title select-serif">Where Architecture <br>& Freedom Converge</h2>
+          <div class="rich-divider"></div>
+        </div>
+
+        <!-- Split Layout with image & narrative -->
+        <div class="about-grid">
+          <div class="about-text-content" data-scroll-reveal="fade-up">
+            <h3 class="narrative-accent-head">"To create own is to awaken the self."</h3>
+            <p class="narrative-p emphasis">
+              Unearth Hostel is not merely a destination; it is an organic manifesto. Conceived as a highly curated residence for creators, architects, and travellers, the estate rises from the crimson-earthed woodlands of Auroville. 
+            </p>
+            <p class="narrative-p text-muted">
+              Here, modern architectural lines melt into raw brick, rich wooden craftsmanship, and verdant flora. We believe that guest accommodation should be a catalyst for inspiration. Guests discover spaces meticulously engineered for both collaborative sparks and profound meditative solitude.
+            </p>
+            
+            <div class="brand-signature-quote">
+              <div class="sig-line"></div>
+              <div class="sig-text">
+                <span class="sig-title">UNEARTH LIFE</span>
+                <span class="sig-desc">Exist Fully. Create Responsibly.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Parallax Image Composition featuring Image 1 (The Oasis Courtyard) -->
+          <div class="about-media-composition" data-scroll-reveal="fade-up" data-delay="200">
+            <div class="aspect-image-container parallax-parent">
+              <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/420210328.jpg?k=70803f872bbf95afd8a306a2e564629e71c96986e0399a4af866104870eda4c0&o=" 
+                   alt="Unearth Oasis Courtyard" 
+                   role="img" 
+                   class="parallax-img img-reveal hover-zoom-effect" 
+                   referrerpolicy="no-referrer" />
+              <div class="image-label-inset font-mono">PLATE 01: THE COURTYARD CIRCLE</div>
+            </div>
+            
+            <!-- Absolute overlapping accent card -->
+            <div class="floating-narrative-card">
+              <div class="fnc-title">THE NOON HARP</div>
+              <p>Observe the shadows dance on terracotta masonry as wind slips through native trees in our central sun circle.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: THE HEARTH / FACILITIES HIGHLIGHTS -->
+    <section id="highlights" class="highlights-grid-section sec-dark">
+      <div class="section-container">
+        <div class="section-header-luxury align-center">
+          <div class="sc-letterhead">EXPERIENCE ELEVATED</div>
+          <h2 class="sc-main-title select-serif">A Sanctuary of Uncommon Facilities</h2>
+          <div class="rich-divider"></div>
+        </div>
+
+        <div class="highlights-grid">
+          <!-- Highlight Item 1 -->
+          <div class="highlight-card" data-scroll-reveal="fade-up" data-delay="100">
+            <div class="hl-hover-overlay"></div>
+            <div class="hl-content">
+              <div class="hl-icon-wrap">
+                <!-- Wifi SVG -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" class="hl-svg">
+                  <path d="M12 20h.01M8.5 16.5C9.7 15.3 11.3 14.5 13 14.5s3.3.8 4.5 2M5 13c2-2 4.6-3 7-3s5 1 7 3M1.5 9.5c3-3 6.6-4.5 10.5-4.5s7.5 1.5 10.5 4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 class="hl-title">Fibre-Optic Connection</h3>
+              <p class="hl-desc">High-speed gigabit Wi-Fi covers the entire woodland garden estate, allowing effortless remote work, digital publishing, and seamless streaming.</p>
+            </div>
+          </div>
+
+          <!-- Highlight Item 2 -->
+          <div class="highlight-card" data-scroll-reveal="fade-up" data-delay="200">
+            <div class="hl-hover-overlay"></div>
+            <div class="hl-content">
+              <div class="hl-icon-wrap">
+                <!-- Parking Car SVG -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" class="hl-svg">
+                  <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3C13 6.8 11.5 6 10.5 6H5c-1.1 0-2 .9-2 2v8c0 .6.4 1 1 1h2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="7" cy="17" r="2" />
+                  <circle cx="15" cy="17" r="2" />
+                  <path d="M13 6v4" />
+                </svg>
+              </div>
+              <h3 class="hl-title">Secure Private Valet</h3>
+              <p class="hl-desc">On-site secured personal parking is provided free for all residents, accompanied by gated security personnel around the clock.</p>
+            </div>
+          </div>
+
+          <!-- Highlight Item 3 -->
+          <div class="highlight-card" data-scroll-reveal="fade-up" data-delay="300">
+            <div class="hl-hover-overlay"></div>
+            <div class="hl-content">
+              <div class="hl-icon-wrap">
+                <!-- Shuttle SVG -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" class="hl-svg">
+                  <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3C13 6.8 11.5 6 10.5 6H5C3.9 6 3 6.9 3 8v8h1" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="7" cy="17" r="2" />
+                  <circle cx="17" cy="17" r="2" />
+                  <path d="M2 13h4" />
+                </svg>
+              </div>
+              <h3 class="hl-title">Private Air Port Transport</h3>
+              <p class="hl-desc">Bespoke airport shuttle services to and from Puducherry and Chennai International transport hubs, coordinated directly for guests.</p>
+            </div>
+          </div>
+
+          <!-- Highlight Item 4 -->
+          <div class="highlight-card" data-scroll-reveal="fade-up" data-delay="400">
+            <div class="hl-hover-overlay"></div>
+            <div class="hl-content">
+              <div class="hl-icon-wrap">
+                <!-- Non-smoking SVG -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" class="hl-svg">
+                  <line x1="18" y1="3" x2="6" y2="15" stroke-linecap="round" stroke-linejoin="round" />
+                  <line x1="22" y1="18" x2="18" y2="18" stroke-linecap="round" stroke-linejoin="round" />
+                  <line x1="22" y1="14" x2="18" y2="14" stroke-linecap="round" stroke-linejoin="round" />
+                  <line x1="15" y1="14" x2="14" y2="14" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M18 11s-2.5-4-1.5-6c0 0-3 1.5-2.5 4" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M14 18H2v-4h12M6 14v4M10 14v4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3 class="hl-title">Pure Non-Smoking Air</h3>
+              <p class="hl-desc">To foster sound body and mind, all personal chambers, sleeping spaces, and main indoor structures are premium smoke-free zones.</p>
+            </div>
+          </div>
+
+          <!-- Highlight Item 5 -->
+          <div class="highlight-card" data-scroll-reveal="fade-up" data-delay="500">
+            <div class="hl-hover-overlay"></div>
+            <div class="hl-content">
+              <div class="hl-icon-wrap">
+                <!-- Disabled SVG -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" class="hl-svg">
+                  <circle cx="12" cy="4" r="1.5" />
+                  <path d="M12 7.5c-3 0-5.5 2.5-5.5 5.5s1.5 5.5 4.5 5.5c2.3 0 4-1.5 4.5-3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="m14 10.5 2.5 3M10 8.5v3.5l1.5 1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3 class="hl-title">Accessible Engineering</h3>
+              <p class="hl-desc">Socio-architectural design crafted with curated facilities for disabled guests, featuring wide pathways and zero-threshold shower steps.</p>
+            </div>
+          </div>
+
+          <!-- Highlight Item 6 -->
+          <div class="highlight-card" data-scroll-reveal="fade-up" data-delay="600">
+            <div class="hl-hover-overlay"></div>
+            <div class="hl-content">
+              <div class="hl-icon-wrap">
+                <!-- Breakfast SVG -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" class="hl-svg">
+                  <path d="M17 8H4v10a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8zM14 2c0 .6-.4 1-1 1H5c-.6 0-1-.4-1-1" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M18 12a3 3 0 1 0 0-6H16v6h2z" stroke-linecap="round" stroke-linejoin="round"/>
+                  <line x1="6" y1="12" x2="6" y2="16" />
+                  <line x1="10" y1="12" x2="10" y2="16" />
+                </svg>
+              </div>
+              <h3 class="hl-title">Earthy Organic Breakfast</h3>
+              <p class="hl-desc">Every morning, enjoy farm-sourced organic coffee, locally roasted dynamic grains, and fresh tropical fruit bowls harvested directly from Auroville farmlands.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Secondary mini photo segment showing bonfire (Image 4) -->
+        <div class="highlight-bonfire-block" data-scroll-reveal="fade-up">
+          <div class="hbb-image-wrap">
+            <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/517053767.jpg?k=93c256a98eafc5e93bccc0b013f29007d705e65010294aa9f2bdd84b12a1e388&o=" 
+                 alt="Unearth Bonfire Garden at Night" 
+                 class="hbb-image" 
+                 referrerpolicy="no-referrer" />
+          </div>
+          <div class="hbb-content-box">
+            <span class="hbb-badge uppercase">Nightlight Rituals</span>
+            <h3 class="hbb-title">The Sacred Hearth</h3>
+            <p class="hbb-p">
+              As darkness covers Auroville, gather around our handcrafted stone fireplace. Deep structural brick seating, the crackle of firewood, and rich stargazing make this the epicentre of deep nocturnal connections.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: CURATED RITUALS / EXPERIENCES -->
+    <section id="experience" class="rituals-timeline sec-light">
+      <div class="section-container">
+        <div class="section-header-luxury align-left">
+          <div class="sc-letterhead">THE FLUX OF TIME</div>
+          <h2 class="sc-main-title select-serif">Curated Life Cycles & <br>Organic Leisure Activities</h2>
+          <div class="rich-divider"></div>
+        </div>
+
+        <div class="timeline-wrapper">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-card" data-scroll-reveal="fade-up">
+            <div class="tc-number">01</div>
+            <div class="tc-title">Asana & Movement</div>
+            <p class="tc-desc">
+              Unfurl your mat. Every morning, explore yoga led by resident masters or direct wellness classes in our open-air garden terrace, greeting warm morning dew.
+            </p>
+            <div class="tc-tag font-mono">DAWN DAILY</div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-card" data-scroll-reveal="fade-up" data-delay="100">
+            <div class="tc-number">02</div>
+            <div class="tc-title">Sprockets & Trails</div>
+            <p class="tc-desc">
+              Mount our crafted off-road cycles and ride the rust-colored dusty dirt tracks surrounding Auroville, from the Matrimandir gardens to secluded tree canopies.
+            </p>
+            <div class="tc-tag font-mono">BIKE RENTAL</div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="timeline-card" data-scroll-reveal="fade-up" data-delay="200">
+            <div class="tc-number">03</div>
+            <div class="tc-title">Film & Shadowplay</div>
+            <p class="tc-desc">
+              Cozy cinema gatherings under stellar skies. We screen avant-garde art films, environmental chronicles, and historical cinema in the garden lounge.
+            </p>
+            <div class="tc-tag font-mono">WEEKLY NIGHTS</div>
+          </div>
+
+          <!-- Timeline Item 4 -->
+          <div class="timeline-card" data-scroll-reveal="fade-up" data-delay="300">
+            <div class="tc-number">04</div>
+            <div class="tc-title">Social Wanderlust</div>
+            <p class="tc-desc">
+              Unlock the energetic lanes of Pondicherry with guided pub crawls, gourmet food pairings, and structured tours of French architecture.
+            </p>
+            <div class="tc-tag font-mono">WEEKEND FLOW</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: SANCTUARY SUITES (ACCOMMODATIONS) -->
+    <section id="accommodation" class="accommodation-showcase sec-dark">
+      <div class="section-container">
+        <div class="section-header-luxury align-center">
+          <div class="sc-letterhead">THE COCOONS</div>
+          <h2 class="sc-main-title select-serif">Refined Resting Chambers</h2>
+          <p class="sc-subtitle">Sustainably crafted timber spaces, soundproofed with clay finishes, built for quietude and inspiring dreams.</p>
+          <div class="rich-divider"></div>
+        </div>
+
+        <div class="rooms-container">
+          <!-- Room item 1: Bunk space (Image 3) -->
+          <div class="room-exclusive-card" data-scroll-reveal="fade-up">
+            <div class="rec-image-panel">
+              <div class="zoom-img-container">
+                <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/421982869.jpg?k=52a692188ae6665132c0e79b016a625fd96b9d9231f58a0768bf61937c161531&o=" 
+                     alt="Unearth Canopy Bunk chambers" 
+                     class="rec-img hover-zoom-effect" 
+                     referrerpolicy="no-referrer" />
+              </div>
+              <div class="rec-price-badge">
+                <span class="price-val">₹1,249</span>
+                <span class="price-cycle">/ NIGHT</span>
+              </div>
+            </div>
+            
+            <div class="rec-content-panel">
+              <span class="rec-meta uppercase font-mono">Shared Solitude</span>
+              <h3 class="rec-title">The Canopy Bed Chamber</h3>
+              <p class="rec-text">
+                Custom architectural carpentry bunk beds shaped out of organic wood. Each sleep unit features dedicated velvet blackout curtains, high-efficiency reading lights, built-in storage drawers, and isolated ventilation ports.
+              </p>
+              
+              <ul class="rec-amenities-list">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="rec-li-svg"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Quiet Zone Soundproofing</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="rec-li-svg"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Climate Control / Air Conditioning</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="rec-li-svg"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Garden Estate Window Views</span>
+                </li>
+              </ul>
+
+              <div class="rec-action-line">
+                <a href="#reserve" class="suite-booking-btn" data-room-type="canopy">
+                  <span>SELECT & BOOK</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="suite-arrow">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Room item 2: Quiet study / Living library space (Image 6 & Image 5 bathroom) -->
+          <div class="room-exclusive-card inverted" data-scroll-reveal="fade-up" data-delay="150">
+            <div class="rec-image-panel">
+              <div class="zoom-img-container">
+                <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/419677468.jpg?k=50e2d4f7e7584f9353c0c40396bda4cc2b6e3dd9fe92b982f7983b307c22b28f&o=" 
+                     alt="Unearth Atelier study lounge library" 
+                     class="rec-img hover-zoom-effect" 
+                     referrerpolicy="no-referrer" />
+              </div>
+              <div class="rec-price-badge">
+                <span class="price-val">₹2,899</span>
+                <span class="price-cycle">/ NIGHT</span>
+              </div>
+            </div>
+            
+            <div class="rec-content-panel">
+              <span class="rec-meta uppercase font-mono">Premium Sanctuary</span>
+              <h3 class="rec-title">The Atelier Living Suite</h3>
+              <p class="rec-text">
+                Designed specifically for authors, researchers, and professional creators. Includes a hand-shaped teak desk, architectural study lamps, a collection of curated volumes, and double acoustic soundproofing layers.
+              </p>
+              
+              <ul class="rec-amenities-list">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="rec-li-svg"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Dedicated Plaster En-Suite Bathroom</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="rec-li-svg"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>In-Room Espresso & Tea Station</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="rec-li-svg"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Double acoustic dampening walls</span>
+                </li>
+              </ul>
+
+              <div class="rec-action-line">
+                <a href="#reserve" class="suite-booking-btn" data-room-type="atelier">
+                  <span>SELECT & BOOK</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="suite-arrow">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: THE ART OF SHADOW & LIGHT (GALLERY) -->
+    <section id="gallery" class="gallery-immersive sec-light">
+      <div class="section-container">
+        <div class="section-header-luxury align-center">
+          <div class="sc-letterhead">THE LOOK OF UNEARTH</div>
+          <h2 class="sc-main-title select-serif">Capturing Sacred Forms & Light</h2>
+          <p class="sc-subtitle">Every photograph recorded lives here. Click on any frame to unfold full scale imagery.</p>
+          <div class="rich-divider"></div>
+        </div>
+
+        <div class="gallery-filtering-bar uppercase font-mono">
+          <span class="filter-item active" data-filter="all">All frames</span>
+          <span class="filter-item" data-filter="interiors">Chambers & Lounges</span>
+          <span class="filter-item" data-filter="exteriors">Gardens & Terraces</span>
+        </div>
+
+        <!-- Exquisite Masonry Grid using ONLY provided URLs -->
+        <div class="masonry-grid-curated">
+          
+          <!-- Image 1 -->
+          <div class="masonry-item item-wide" data-category="exteriors" data-scroll-reveal="fade-up">
+            <div class="masonry-inner" data-src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/420210328.jpg?k=70803f872bbf95afd8a306a2e564629e71c96986e0399a4af866104870eda4c0&o=">
+              <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/420210328.jpg?k=70803f872bbf95afd8a306a2e564629e71c96986e0399a4af866104870eda4c0&o=" 
+                   alt="Oasis Courtyard Circle" 
+                   class="masonry-img" 
+                   referrerpolicy="no-referrer" />
+              <div class="masonry-mask">
+                <span class="mask-num">01</span>
+                <h4 class="mask-title">Oasis Courtyard Circle</h4>
+                <p class="mask-desc">Observe the native canopy from brick-paved terraces</p>
+                <div class="mask-action-icon">+</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 2 -->
+          <div class="masonry-item" data-category="interiors" data-scroll-reveal="fade-up" data-delay="100">
+            <div class="masonry-inner" data-src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/419852206.jpg?k=81ecaa4560c24db41afc07e3ce0add8af0d46eaf10f4a2f2f648e5ec0c14ef45&o=">
+              <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/419852206.jpg?k=81ecaa4560c24db41afc07e3ce0add8af0d46eaf10f4a2f2f648e5ec0c14ef45&o=" 
+                   alt="Minimalist Vault Lounge" 
+                   class="masonry-img" 
+                   referrerpolicy="no-referrer" />
+              <div class="masonry-mask">
+                <span class="mask-num">02</span>
+                <h4 class="mask-title">The Vaulted Lounge</h4>
+                <p class="mask-desc">Steel and natural wood in complete aesthetic sync</p>
+                <div class="mask-action-icon">+</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 3 -->
+          <div class="masonry-item" data-category="interiors" data-scroll-reveal="fade-up" data-delay="200">
+            <div class="masonry-inner" data-src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/421982869.jpg?k=52a692188ae6665132c0e79b016a625fd96b9d9231f58a0768bf61937c161531&o=">
+              <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/421982869.jpg?k=52a692188ae6665132c0e79b016a625fd96b9d9231f58a0768bf61937c161531&o=" 
+                   alt="Canopy Dwellings" 
+                   class="masonry-img" 
+                   referrerpolicy="no-referrer" />
+              <div class="masonry-mask">
+                <span class="mask-num">03</span>
+                <h4 class="mask-title">Canopy Sleep Dwellings</h4>
+                <p class="mask-desc">Quiet bunks crafted with personal privacy curtains</p>
+                <div class="mask-action-icon">+</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 4 -->
+          <div class="masonry-item" data-category="exteriors" data-scroll-reveal="fade-up" data-delay="150">
+            <div class="masonry-inner" data-src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/517053767.jpg?k=93c256a98eafc5e93bccc0b013f29007d705e65010294aa9f2bdd84b12a1e388&o=">
+              <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/517053767.jpg?k=93c256a98eafc5e93bccc0b013f29007d705e65010294aa9f2bdd84b12a1e388&o=" 
+                   alt="The Hearth" 
+                   class="masonry-img" 
+                   referrerpolicy="no-referrer" />
+              <div class="masonry-mask">
+                <span class="mask-num">04</span>
+                <h4 class="mask-title">Curated Hearth Circle</h4>
+                <p class="mask-desc">Fireplace crackles under tall whispering leaves</p>
+                <div class="mask-action-icon">+</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 5 -->
+          <div class="masonry-item" data-category="interiors" data-scroll-reveal="fade-up" data-delay="250">
+            <div class="masonry-inner" data-src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/419695288.jpg?k=1e5d4b0337f786f91094d6efda76785826281150b45c1db310ade474d1821673&o=">
+              <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/419695288.jpg?k=1e5d4b0337f786f91094d6efda76785826281150b45c1db310ade474d1821673&o=" 
+                   alt="Monolithic Plaster Bathroom" 
+                   class="masonry-img" 
+                   referrerpolicy="no-referrer" />
+              <div class="masonry-mask">
+                <span class="mask-num">05</span>
+                <h4 class="mask-title">Plaster Bath Chambers</h4>
+                <p class="mask-desc">Microconcrete aesthetics meeting precision black brassware</p>
+                <div class="mask-action-icon">+</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 6 -->
+          <div class="masonry-item item-wide" data-category="interiors" data-scroll-reveal="fade-up" data-delay="300">
+            <div class="masonry-inner" data-src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/419677468.jpg?k=50e2d4f7e7584f9353c0c40396bda4cc2b6e3dd9fe92b982f7983b307c22b28f&o=">
+              <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/419677468.jpg?k=50e2d4f7e7584f9353c0c40396bda4cc2b6e3dd9fe92b982f7983b307c22b28f&o=" 
+                   alt="The Atelier Living Library" 
+                   class="masonry-img" 
+                   referrerpolicy="no-referrer" />
+              <div class="masonry-mask">
+                <span class="mask-num">06</span>
+                <h4 class="mask-title">The Atelier Reading Space</h4>
+                <p class="mask-desc">Dedicated library desk for continuous creative output</p>
+                <div class="mask-action-icon">+</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXQUISITE LIGHTBOX OVERLAY -->
+    <div id="lightbox" class="lightbox-overlay">
+      <button class="lightbox-close" aria-label="Close image popup">&times;</button>
+      <button class="lightbox-arrow arrow-left" aria-label="Previous image">&lsaquo;</button>
+      <div class="lightbox-image-container">
+        <img id="lightbox-img" src="" alt="Enlarged curated visual" referrerpolicy="no-referrer" />
+        <div id="lightbox-caption" class="font-mono">PLATE: SECURE ATMOSPHERE</div>
+      </div>
+      <button class="lightbox-arrow arrow-right" aria-label="Next image">&rsaquo;</button>
+    </div>
+
+    <!-- SECTION 7: VOICES FROM THE SANCTUARY (TESTIMONIALS) -->
+    <section id="testimonials" class="testimonials-interactive sec-dark">
+      <div class="section-container">
+        <div class="section-header-luxury align-center">
+          <div class="sc-letterhead">EXPERIENCED RESONANCE</div>
+          <h2 class="sc-main-title select-serif">Voices of the Seekers</h2>
+          <div class="rich-divider"></div>
+        </div>
+
+        <div class="slider-outer-frame">
+          <!-- Slider list container -->
+          <div class="testimonials-slider-track">
+            
+            <!-- Slide 1 -->
+            <div class="testimonial-slide active">
+              <div class="quote-symbol">&ldquo;</div>
+              <p class="slide-quote">
+                "An absolute architectural masterpiece. The level of design detail in Unearth’s wooden frames, the quiet rustling garden, and natural microconcrete wall treatments is unparalleled. It feels more like an upscale eco-villa than a hostel. I stayed for three weeks and completed my manuscript."
+              </p>
+              <div class="slide-author-row">
+                <div class="sa-info">
+                  <div class="sa-name">Alessia Marchesi</div>
+                  <div class="sa-role font-mono">NOVELIST & ANTHROPOLOGIST, MILAN</div>
+                </div>
+                <div class="sa-stars">
+                  <span>9.6 / 10 Locale Rating</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="testimonial-slide">
+              <div class="quote-symbol">&ldquo;</div>
+              <p class="slide-quote">
+                "Beautiful physical curation. Having high-speed fiber everywhere meant I could support operations easily while spending the evenings in the garden by the open bonfire talking about sustainability philosophy with global travelers. The couple setup was highly recommended."
+              </p>
+              <div class="slide-author-row">
+                <div class="sa-info">
+                  <div class="sa-name">Nils & Kaisa</div>
+                  <div class="sa-role font-mono">CREATIVE DUO, STOCKHOLM</div>
+                </div>
+                <div class="sa-stars">
+                  <span>10 / 10 Perfect Stay</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="testimonial-slide">
+              <div class="quote-symbol">&ldquo;</div>
+              <p class="slide-quote">
+                "We loved the morning sessions. You wake up surrounded by garden dew, grab organic coffee from Auroville farmlands and slide straight into deep meditation. True quietude, highly sophisticated host check-in protocols, and perfect proximity to local architectural structures."
+              </p>
+              <div class="slide-author-row">
+                <div class="sa-info">
+                  <div class="sa-name">Vikram Chawla</div>
+                  <div class="sa-role font-mono">ARCHITECTURAL SCHOLAR, NEW DELHI</div>
+                </div>
+                <div class="sa-stars">
+                  <span>9.2 Couples Rating</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Slider Controls -->
+          <div class="slider-navigation-controls font-mono">
+            <button id="slider-prev-btn" class="slider-arrow">&larr; PREVIOUS</button>
+            <div class="slider-pagination-dots">
+              <span class="slider-dot active" data-index="0"></span>
+              <span class="slider-dot" data-index="1"></span>
+              <span class="slider-dot" data-index="2"></span>
+            </div>
+            <button id="slider-next-btn" class="slider-arrow">NEXT &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: LOCATION & JOURNEY (MAP & PROXIMITY) -->
+    <section id="location" class="location-geography sec-light">
+      <div class="section-container">
+        <div class="location-top-split">
+          <!-- Text column -->
+          <div class="loc-text-col" data-scroll-reveal="fade-up">
+            <div class="sc-letterhead">THE COORDINATE INDEX</div>
+            <h2 class="sc-main-title select-serif">The Threshold of Auroville</h2>
+            <div class="rich-divider-thin"></div>
+            
+            <p class="loc-description">
+              Unearth is situated directly on Auroville Road in a quiet botanical grove, within walking distance to the Solar Kitchen and minutes of travel to the golden monument Matrimandir. While deeply isolated inside organic flora, it links smoothly to the coastal town Pondicherry.
+            </p>
+
+            <address class="loc-address-box">
+              <div class="loc-address-header font-mono">THE LOCATION VECTOR</div>
+              <p>Near Dinesh Restaurant, Auroville Road,<br>near solar kitchen, 605101 Auroville, India</p>
+            </address>
+
+            <!-- Attractions Table -->
+            <div class="loc-proximity-table">
+              <div class="table-row">
+                <span class="table-lbl">Sri Aurobindo Ashram</span>
+                <span class="table-line"></span>
+                <span class="table-val font-mono">10 KM</span>
+              </div>
+              <div class="table-row">
+                <span class="table-lbl">Manakula Vinayagar Temple</span>
+                <span class="table-line"></span>
+                <span class="table-val font-mono">10 KM</span>
+              </div>
+              <div class="table-row">
+                <span class="table-lbl">Pondicherry Museum</span>
+                <span class="table-line"></span>
+                <span class="table-val font-mono">11 KM</span>
+              </div>
+              <div class="table-row">
+                <span class="table-lbl">Bharathi Park Gardens</span>
+                <span class="table-line"></span>
+                <span class="table-val font-mono">11 KM</span>
+              </div>
+              <div class="table-row">
+                <span class="table-lbl">Puducherry Airport (PNY)</span>
+                <span class="table-line"></span>
+                <span class="table-val font-mono">11 KM</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Abstract vector map panel (luxury motion styling) -->
+          <div class="loc-map-vector-panel" data-scroll-reveal="fade-up" data-delay="200">
+            <div class="map-artwork">
+              <div class="map-aura-wave"></div>
+              <div class="map-aura-wave secondary"></div>
+              
+              <!-- Clean minimal representation coordinates -->
+              <div class="map-pin-site">
+                <div class="pin-pulse"></div>
+                <div class="pin-inner"></div>
+                <div class="pin-title uppercase font-mono">UNEARTH SANCTUARY</div>
+              </div>
+
+              <!-- Node connections representing attractions -->
+              <div class="map-attraction-node temple" style="top:25%; left:65%;">
+                <span class="node-dot"></span>
+                <span class="node-label font-mono">Solar Kitchen</span>
+              </div>
+              <div class="map-attraction-node ashram" style="top:70%; left:30%;">
+                <span class="node-dot"></span>
+                <span class="node-label font-mono">Ashram (10km)</span>
+              </div>
+              <div class="map-attraction-node airport" style="top:85%; left:75%;">
+                <span class="node-dot"></span>
+                <span class="node-label font-mono">Puducherry Airport (11km)</span>
+              </div>
+              
+              <!-- Mathematical lines across map vector -->
+              <svg class="map-connecting-lines" viewBox="0 0 400 400">
+                <path d="M200 200 L120 100" stroke="rgba(223, 207, 190, 0.2)" stroke-dasharray="4,4" />
+                <path d="M200 200 L120 280" stroke="rgba(223, 207, 190, 0.2)" stroke-dasharray="4,4" />
+                <path d="M200 200 L300 340" stroke="rgba(223, 207, 190, 0.2)" stroke-dasharray="4,4" />
+                <path d="M200 200 L260 100" stroke="rgba(223, 207, 190, 0.2)" stroke-dasharray="4,4" stroke-width="1.5"/>
+              </svg>
+
+              <!-- Radial coordinates info at bottom card of map -->
+              <div class="map-compass-axis">
+                <div class="compass-dial"></div>
+                <div class="compass-coords font-mono">LAT 11°59'10.3"N | LON 79°48'33.1"E</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9: INTEGRATED RESERVATION SUITE (CTA) -->
+    <section id="reserve" class="booking-modular-suite sec-dark">
+      <div class="section-container">
+        <div class="booking-box-layout">
+          <!-- Text and info Panel -->
+          <div class="bbl-narrative" data-scroll-reveal="fade-up">
+            <div class="sc-letterhead">INITIATE PRESENCE</div>
+            <h2 class="sc-main-title select-serif">Claim Your Creative Cocoon</h2>
+            <div class="rich-divider-thin"></div>
+            <p class="bbl-lead">
+              Your transition into the Auroville flow begins here. Complete our premium reservation inquiry. All rates dynamically lock checked-in spaces with complete security guarantee.
+            </p>
+            
+            <div class="bbl-highlights-row font-mono">
+              <div class="bbl-hl-cell">
+                <span class="bbl-hl-num">9.0</span>
+                <span class="bbl-hl-txt">Location Quality</span>
+              </div>
+              <div class="bbl-hl-cell">
+                <span class="bbl-hl-num">FREE</span>
+                <span class="bbl-hl-txt">Cancel (48h Notice)</span>
+              </div>
+              <div class="bbl-hl-cell">
+                <span class="bbl-hl-num">100%</span>
+                <span class="bbl-hl-txt">Secure Gated Stay</span>
+              </div>
+            </div>
+
+            <!-- Embedded check-in check-out instructions -->
+            <div class="bbl-check-policies">
+              <div class="policy font-mono">CHECK-IN: 14:00 - 21:00 CEST</div>
+              <div class="policy font-mono">CHECK-OUT: 08:00 - 11:00 CEST</div>
+            </div>
+          </div>
+
+          <!-- Real booking form that dynamically processes checked pricing -->
+          <div class="bbl-form-panel" data-scroll-reveal="fade-up" data-delay="150" id="booking-suite-anchor">
+            <form id="reservation-live-form" class="reserve-html-form" onsubmit="return false;">
+              
+              <div class="form-group-triple">
+                <!-- Suite Selection -->
+                <div class="form-field-unit">
+                  <label for="room-select" class="field-label font-mono">RESTING CHAMBER</label>
+                  <select id="room-select" class="field-input select-icon" required>
+                    <option value="canopy" data-price="1249" selected>The Canopy Bed Chamber (₹1,249 / Night)</option>
+                    <option value="atelier" data-price="2899">The Atelier Living Suite (₹2,899 / Night)</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Date picker row -->
+              <div class="form-group-split">
+                <div class="form-field-unit">
+                  <label for="checkin-date" class="field-label font-mono">ARRIVING DATE</label>
+                  <input type="date" id="checkin-date" class="field-input" required />
+                </div>
+                <div class="form-field-unit">
+                  <label for="checkout-date" class="field-label font-mono">DEPARTURE DATE</label>
+                  <input type="date" id="checkout-date" class="field-input" required />
+                </div>
+              </div>
+
+              <!-- Guest Selector and shuttle service -->
+              <div class="form-group-split">
+                <div class="form-field-unit">
+                  <label for="guests-count" class="field-label font-mono">GUEST RESIDENTS</label>
+                  <select id="guests-count" class="field-input" required>
+                    <option value="1">1 Creative Seekers</option>
+                    <option value="2">2 Creative Seekers</option>
+                    <option value="3">3 Creative Seekers</option>
+                  </select>
+                </div>
+                <div class="form-field-unit">
+                  <label for="airport-shuttle" class="field-label font-mono">AIRPORT SHUTTLE</label>
+                  <select id="airport-shuttle" class="field-input">
+                    <option value="no" data-price="0" selected>Not Required</option>
+                    <option value="yes" data-price="1500">Coordinate Pick-up (+₹1,500)</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Real-time calculator output ledger (Luxury transparent screen) -->
+              <div class="live-ledger-calculator font-mono">
+                <div class="ledger-row">
+                  <span>Base Rate (<span id="ledger-nights">1</span> Night)</span>
+                  <span id="ledger-base-price">₹1,249</span>
+                </div>
+                <div class="ledger-row" id="ledger-shuttle-row" style="display:none;">
+                  <span>Airport Logistics Vector</span>
+                  <span id="ledger-shuttle-price">₹1,500</span>
+                </div>
+                <div class="ledger-row tax-row">
+                  <span>Sustainable Eco Levy (GST 12%)</span>
+                  <span id="ledger-tax-price">₹150</span>
+                </div>
+                <div class="ledger-divider"></div>
+                <div class="ledger-row ledger-total">
+                  <span>ESTIMATED DOCK TOTAL</span>
+                  <span id="ledger-total-price" class="gold-emphasis">₹1,399</span>
+                </div>
+              </div>
+
+              <!-- Booking Submit Action Buttons -->
+              <button type="submit" id="submit-booking-btn" class="form-submit-gold font-mono">
+                <span class="btn-primary-text">TRANSMIT INQUIRY & BOOK</span>
+                <span class="btn-sending-text" style="display:none;">CONNECTING COCOON SECURE...</span>
+              </button>
+
+              <div class="form-secure-assertion font-mono">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="shield-svg"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <span>GUEST BOOK DIRECT COVENANT &bull; FAST RESERVATION RESPONSE</span>
+              </div>
+            </form>
+
+            <!-- EXQUISITE SUCCESS CARD overlay within form -->
+            <div id="booking-success-screen" class="success-screen-overlay" style="display:none;">
+              <div class="success-card-content">
+                <div class="success-circle">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="success-tick"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <h3 class="success-head select-serif">Cocoon Allocated</h3>
+                <p class="success-desc">
+                  Your reservation request of security has been locked. Reference code is <strong id="success-ref-code" class="font-mono text-gold">UN-48902A</strong>. We are transmitting checkin protocols to your registered accounts.
+                </p>
+                <div class="success-summary-ledger font-mono">
+                  <div class="ssl-row"><span>Arriving</span><span id="ssl-in-date">--</span></div>
+                  <div class="ssl-row"><span>Suite Type</span><span id="ssl-room-type">--</span></div>
+                  <div class="ssl-row"><span>Amount Logged</span><span id="ssl-total-price" class="text-gold">--</span></div>
+                </div>
+                <button type="button" id="reset-booking-btn" class="secondary-btn-outline minimal-size font-mono">ALLOCATE NEW SPACE</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- LEGACY FOOTER SECTION -->
+  <footer id="main-footer">
+    <div class="footer-top">
+      <div class="section-container">
+        <div class="footer-layout-grid">
+          
+          <!-- Logo & Brand Columns -->
+          <div class="footer-brand-col">
+            <div class="f-logo-area">
+              <span class="f-logo-un">UN</span><span class="f-logo-earth">EARTH</span>
+            </div>
+            <p class="f-brand-text">
+              An award-winning sanctuary eco-hostel uniting minimalist geometry, regional craftsmanship, and raw woodland freedom. Created in Auroville, India.
+            </p>
+            <div class="f-coordinates font-mono">11.9862° N / 79.8092° E &bull; ELEV 42M</div>
+          </div>
+
+          <!-- Quick Navigation Links -->
+          <div class="footer-links-col">
+            <h4 class="f-col-header font-mono">DISCOVER SITE</h4>
+            <ul class="f-links-list">
+              <li><a href="#about">The Narrative</a></li>
+              <li><a href="#highlights">The Hearth</a></li>
+              <li><a href="#experience">Curated Activities</a></li>
+              <li><a href="#accommodation">Sleep Chambers</a></li>
+              <li><a href="#gallery">Shadow & Light Gallery</a></li>
+              <li><a href="#testimonials">Guest Testimonies</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact / Location Col -->
+          <div class="footer-links-col">
+            <h4 class="f-col-header font-mono">THE ESTATE</h4>
+            <p class="f-contact-p">
+              Near Dinesh Restaurant,<br>
+              Auroville Road, near solar kitchen,<br>
+              605101 Auroville, Pondicherry, India
+            </p>
+            <div class="f-interactive-comms font-mono">
+              <a href="mailto:hospitality@unearthhostel.com" class="footer-link-line">hospitality@unearthhostel.com</a>
+              <a href="tel:+919845300810" class="footer-link-line">+91 98453 00810</a>
+            </div>
+          </div>
+
+          <!-- Social links -->
+          <div class="footer-links-col">
+            <h4 class="f-col-header font-mono">JOURNAL & STREAM</h4>
+            <p class="f-contact-p">Sign up to receive periodic bulletins from Auroville.</p>
+            <form class="f-newsletter-form" onsubmit="return false;">
+              <input type="email" placeholder="YOUR EMAIL DIRECTORY" class="f-news-input font-mono" required />
+              <button type="submit" class="f-news-submit">&rarr;</button>
+            </form>
+            <div class="f-socials-row font-mono">
+              <a href="#" class="social-span">INSTAGRAM</a>
+              <a href="#" class="social-span">PINTEREST</a>
+              <a href="#" class="social-span">YOUTUBE</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom copyrights with standard non-clutter compliance -->
+    <div class="footer-bottom">
+      <div class="section-container">
+        <div class="fb-split">
+          <span class="fb-copy font-mono">&copy; 2026 UNEARTH HOSTEL ECO-RETREAT. ALL RIGHTS PRESERVED.</span>
+          <span class="fb-author font-mono">A PREMIUM HOSPITALITY PRESENTATION CONCEPT</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Include premium customized scripts -->
+  <script type="module" src="/script.js"></script>
+</body>
+</html>

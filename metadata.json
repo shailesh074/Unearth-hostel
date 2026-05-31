@@ -1,0 +1,6 @@
+{
+  "name": "Unearth Hostel",
+  "description": "A premium, luxury hospitality web experience for Unearth Hostel, Auroville. Features immersive storytelling, cinematic scroll effects, and exquisite boutique branding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
